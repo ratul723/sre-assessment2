@@ -3,5 +3,13 @@
 2025-11-27 10:05:28,789 - ERROR - Proxy request failed: GET /proxy from 192.168.1.100 - Error: Gateway timeout - Duration: 3.123s
 2025-11-27 10:18:35,234 - INFO - Proxy request received: GET /proxy from 192.168.1.105
 2025-11-27 10:18:35,567 - INFO - Proxy request completed: GET /proxy from 192.168.1.105 - Status: 200 - Duration: 0.012s
+2025-11-27 11:30:18,234 - INFO - Proxy request received: GET /proxy from 192.168.1.120
+2025-11-27 11:30:18,267 - INFO - Proxy request completed: GET /proxy from 192.168.1.120 - Status: 200 - Duration: 0.013s
 2025-11-27 14:22:18,456 - INFO - Proxy request received: GET /proxy from 192.168.1.88
 2025-11-27 14:22:18,789 - INFO - Proxy request completed: GET /proxy from 192.168.1.88 - Status: 200 - Duration: 0.015s
+2025-11-27 18:30:15,234 - INFO - Proxy request received: GET /proxy from 192.168.1.150
+2025-11-27 18:30:18,567 - ERROR - Proxy request failed: GET /proxy from 192.168.1.150 - Error: Gateway timeout - Duration: 3.089s
+2025-11-27 20:15:50,890 - INFO - Proxy request received: GET /proxy from 192.168.1.200
+2025-11-27 20:15:50,923 - INFO - Proxy request completed: GET /proxy from 192.168.1.200 - Status: 200 - Duration: 0.011s
+2025-11-27 22:55:45,456 - INFO - Proxy request received: GET /proxy from 192.168.1.250
+2025-11-27 22:55:45,489 - INFO - Proxy request completed: GET /proxy from 192.168.1.250 - Status: 200 - Duration: 0.014s
