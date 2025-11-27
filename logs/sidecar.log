@@ -1,0 +1,7 @@
+2025-11-27 10:00:20,123 - INFO - Starting sidecar proxy on 0.0.0.0:9000
+2025-11-27 10:05:25,456 - INFO - Proxy request received: GET /proxy from 192.168.1.100
+2025-11-27 10:05:28,789 - ERROR - Proxy request failed: GET /proxy from 192.168.1.100 - Error: Gateway timeout - Duration: 3.123s
+2025-11-27 10:18:35,234 - INFO - Proxy request received: GET /proxy from 192.168.1.105
+2025-11-27 10:18:35,567 - INFO - Proxy request completed: GET /proxy from 192.168.1.105 - Status: 200 - Duration: 0.012s
+2025-11-27 14:22:18,456 - INFO - Proxy request received: GET /proxy from 192.168.1.88
+2025-11-27 14:22:18,789 - INFO - Proxy request completed: GET /proxy from 192.168.1.88 - Status: 200 - Duration: 0.015s

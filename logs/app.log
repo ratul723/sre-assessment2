@@ -1,0 +1,8 @@
+2025/11/27 10:00:15 Starting server on :8080
+2025/11/27 10:05:23 Request from 192.168.1.100:54321: counter=1
+2025/11/27 10:05:25 Request completed in 2.001234567s
+2025/11/27 10:12:45 Health check from 10.244.0.1:45678
+2025/11/27 10:18:32 Request from 192.168.1.105:52341: counter=2
+2025/11/27 10:18:34 Request completed in 2.002145678s
+2025/11/27 14:22:15 Request from 192.168.1.88:44567: counter=47
+2025/11/27 14:22:17 Request completed in 2.003456789s
